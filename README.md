@@ -41,7 +41,7 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-2021-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2021-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2021-dark.svg"><img src="assets/graph-2021-light.svg" width="100%" alt="Contribution graph for 2021: 50 contributions."></picture>
 </details>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="451 contributions in the last 30 days, day by day."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="446 contributions in the last 30 days, day by day."></picture>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: full-stack engineer from Colombia. Now: Software Engineer at Solvo Global, building with Claude Code and MCP, learning RAG and Vertex AI."></picture>
 
