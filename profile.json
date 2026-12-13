@@ -4,8 +4,8 @@
     "name": "Jacobo",
     "monogram": "JJ",
     "tagline": "Full-stack engineer from Colombia. I take products from idea to production, with AI in the stack.",
-    "site_label": "jacobo-jacome.vercel.app",
-    "site_url": "https://jacobo-jacome.vercel.app",
+    "site_label": "my portfolio",
+    "site_url": "https://jacobo-jacome.jacobojacome.workers.dev",
     "chips": ["Next.js · TypeScript", "FlutterFlow expert", "AI agents & MCP", "Supabase · Firebase"]
   },
   "badges": [
@@ -13,8 +13,8 @@
      "url": "https://www.linkedin.com/in/jacobo-j%C3%A1come-5bab44213/"},
     {"id": "mail", "label": "Email", "handle": "jacobojacome@gmail.com", "icon": "mail", "tile": "rose",
      "url": "mailto:jacobojacome@gmail.com"},
-    {"id": "site", "label": "Portfolio", "handle": "jacobo-jacome.vercel.app", "icon": "globe", "tile": "teal",
-     "url": "https://jacobo-jacome.vercel.app"}
+    {"id": "site", "label": "Portfolio", "handle": "jacobo-jacome.jacobojacome.workers.dev", "icon": "globe", "tile": "teal",
+     "url": "https://jacobo-jacome.jacobojacome.workers.dev"}
   ],
   "whoami": {
     "title": "jacobo@colombia: ~",
