@@ -5,7 +5,7 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/jacobo-j%C3%A1come-5bab44213/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-li-dark.svg"><img src="assets/badge-li-light.svg" alt="LinkedIn: Jacobo Jácome" height="44"></picture></a>
 <a href="mailto:jacobojacome@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mail-dark.svg"><img src="assets/badge-mail-light.svg" alt="Email: jacobojacome@gmail.com" height="44"></picture></a>
-<a href="https://jacobo-jacome.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Portfolio: jacobo-jacome.vercel.app" height="44"></picture></a>
+<a href="https://jacobo-jacome.jacobojacome.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Portfolio: jacobo-jacome.vercel.app" height="44"></picture></a>
 </p>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 1,886 contributions in the last year, 6-day current streak, longest streak 13 days, 3,659 contributions since 2021."></picture>
