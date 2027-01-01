@@ -8,17 +8,21 @@
 <a href="https://jacobo-jacome.jacobojacome.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Portfolio: jacobo-jacome.jacobojacome.workers.dev" height="44"></picture></a>
 </p>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 2,003 contributions in the last year, 10-day current streak, longest streak 13 days, 3,889 contributions since 2021."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 2,007 contributions in the last year, 11-day current streak, longest streak 13 days, 3,893 contributions since 2021."></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="Contribution graph: 1,199 contributions in the last 6 months."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="Contribution graph: 1,193 contributions in the last 6 months."></picture>
 
 <details><summary><b>Last 12 months</b></summary>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="Contribution graph: 2,003 contributions in the last 12 months."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="Contribution graph: 2,007 contributions in the last 12 months."></picture>
 </details>
-<details><summary><b>2026</b> · 2,003 contributions</summary>
+<details><summary><b>2027</b> · 0 contributions</summary>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="Contribution graph for 2026: 2,003 contributions."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-2027-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2027-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2027-dark.svg"><img src="assets/graph-2027-light.svg" width="100%" alt="Contribution graph for 2027: 0 contributions."></picture>
+</details>
+<details><summary><b>2026</b> · 2,007 contributions</summary>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="Contribution graph for 2026: 2,007 contributions."></picture>
 </details>
 <details><summary><b>2025</b> · 991 contributions</summary>
 
@@ -41,7 +45,7 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/graph-2021-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2021-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2021-dark.svg"><img src="assets/graph-2021-light.svg" width="100%" alt="Contribution graph for 2021: 50 contributions."></picture>
 </details>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="343 contributions in the last 30 days, day by day."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="346 contributions in the last 30 days, day by day."></picture>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: full-stack engineer from Colombia. Now: Software Engineer at Solvo Global, building with Claude Code and MCP, learning RAG and Vertex AI."></picture>
 
